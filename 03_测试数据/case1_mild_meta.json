@@ -1,0 +1,58 @@
+{
+  "name": "case1_mild",
+  "note": "compare由base经相似变换+光照变化+真实差异生成；gt_mask为compare坐标系真值",
+  "geometric": {
+    "angle": 4.0,
+    "scale": 1.05,
+    "tx": 8.0,
+    "ty": -6.0
+  },
+  "illumination": {
+    "alpha": 1.08,
+    "beta": 6,
+    "noise": 1.5
+  },
+  "change_specs": [
+    {
+      "kind": "rect",
+      "x": 380,
+      "y": 60,
+      "w": 58,
+      "h": 58,
+      "color": [
+        10,
+        10,
+        220
+      ]
+    },
+    {
+      "kind": "circle",
+      "x": 60,
+      "y": 250,
+      "w": 66,
+      "h": 66,
+      "color": [
+        240,
+        200,
+        20
+      ]
+    }
+  ],
+  "gt_regions": [
+    {
+      "x": 380,
+      "y": 60,
+      "w": 59,
+      "h": 59,
+      "area": 3481
+    },
+    {
+      "x": 60,
+      "y": 250,
+      "w": 67,
+      "h": 67,
+      "area": 3409
+    }
+  ],
+  "ground_truth_pixel_count": 6890
+}
