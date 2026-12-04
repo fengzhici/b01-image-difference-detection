@@ -1,0 +1,18 @@
+{
+  "name": "case3_light_only",
+  "note": "compare由base经相似变换+光照变化+真实差异生成；gt_mask为compare坐标系真值",
+  "geometric": {
+    "angle": 2.0,
+    "scale": 1.0,
+    "tx": 3.0,
+    "ty": 2.0
+  },
+  "illumination": {
+    "alpha": 1.2,
+    "beta": 18,
+    "noise": 2.0
+  },
+  "change_specs": [],
+  "gt_regions": [],
+  "ground_truth_pixel_count": 0
+}
