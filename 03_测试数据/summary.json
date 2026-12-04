@@ -1,0 +1,159 @@
+{
+  "cases": [
+    {
+      "name": "case1_mild",
+      "note": "compare由base经相似变换+光照变化+真实差异生成；gt_mask为compare坐标系真值",
+      "geometric": {
+        "angle": 4.0,
+        "scale": 1.05,
+        "tx": 8.0,
+        "ty": -6.0
+      },
+      "illumination": {
+        "alpha": 1.08,
+        "beta": 6,
+        "noise": 1.5
+      },
+      "change_specs": [
+        {
+          "kind": "rect",
+          "x": 380,
+          "y": 60,
+          "w": 58,
+          "h": 58,
+          "color": [
+            10,
+            10,
+            220
+          ]
+        },
+        {
+          "kind": "circle",
+          "x": 60,
+          "y": 250,
+          "w": 66,
+          "h": 66,
+          "color": [
+            240,
+            200,
+            20
+          ]
+        }
+      ],
+      "gt_regions": [
+        {
+          "x": 380,
+          "y": 60,
+          "w": 59,
+          "h": 59,
+          "area": 3481
+        },
+        {
+          "x": 60,
+          "y": 250,
+          "w": 67,
+          "h": 67,
+          "area": 3409
+        }
+      ],
+      "ground_truth_pixel_count": 6890
+    },
+    {
+      "name": "case2_hard",
+      "note": "compare由base经相似变换+光照变化+真实差异生成；gt_mask为compare坐标系真值",
+      "geometric": {
+        "angle": -9.0,
+        "scale": 0.94,
+        "tx": -14.0,
+        "ty": 12.0
+      },
+      "illumination": {
+        "alpha": 0.85,
+        "beta": -10,
+        "noise": 2.5
+      },
+      "change_specs": [
+        {
+          "kind": "text",
+          "x": 300,
+          "y": 300,
+          "w": 150,
+          "h": 36,
+          "color": [
+            255,
+            255,
+            255
+          ],
+          "text": "NEW!"
+        },
+        {
+          "kind": "rect",
+          "x": 70,
+          "y": 70,
+          "w": 55,
+          "h": 45,
+          "color": [
+            30,
+            200,
+            30
+          ]
+        },
+        {
+          "kind": "erase",
+          "x": 240,
+          "y": 180,
+          "w": 50,
+          "h": 50,
+          "color": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "gt_regions": [
+        {
+          "x": 70,
+          "y": 70,
+          "w": 56,
+          "h": 46,
+          "area": 2576
+        },
+        {
+          "x": 240,
+          "y": 180,
+          "w": 51,
+          "h": 51,
+          "area": 2601
+        },
+        {
+          "x": 300,
+          "y": 300,
+          "w": 151,
+          "h": 37,
+          "area": 5587
+        }
+      ],
+      "ground_truth_pixel_count": 10764
+    },
+    {
+      "name": "case3_light_only",
+      "note": "compare由base经相似变换+光照变化+真实差异生成；gt_mask为compare坐标系真值",
+      "geometric": {
+        "angle": 2.0,
+        "scale": 1.0,
+        "tx": 3.0,
+        "ty": 2.0
+      },
+      "illumination": {
+        "alpha": 1.2,
+        "beta": 18,
+        "noise": 2.0
+      },
+      "change_specs": [],
+      "gt_regions": [],
+      "ground_truth_pixel_count": 0
+    }
+  ],
+  "seed": 2026
+}
